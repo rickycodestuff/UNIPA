@@ -1,0 +1,80 @@
+\documentclass[11pt, a4paper]{article}
+
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{fontspec}
+\usepackage[italian, english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{italian}
+\babelfont{rm}{Noto Sans}
+
+\usepackage{xcolor}
+% Definizione colori per i link ipertestuali
+\definecolor{primaryblue}{RGB}{24, 76, 120}
+\definecolor{linkblue}{RGB}{13, 110, 253}
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkblue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Teoria dei Segnali - Indice Generale},
+    pdfpagemode=UseOutlines,
+    linktoc=all % Rende cliccabile sia il testo che il numero di pagina nell'indice
+}
+
+\title{\textbf{\Huge Teoria dei Segnali}\\[0.5em] \Large Indice e Appunti del Corso}
+\author{Autore}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\vspace{1cm}
+
+% --- SEZIONE INDICE GENERALE ---
+\tableofcontents
+\newpage
+
+% --- CONTENUTI / STRUTTURA DEL CORSO ---
+% Sostituisci o includi i tuoi file .tex presenti nella cartella src/
+% Esempio: \input{src/tipologie.tex} oppure \input{src/grafici segnali.tex}
+
+\section{Introduzione ai Segnali}
+\label{sec:introduzione}
+Questo è un testo di esempio per la prima sezione del corso di Teoria dei Segnali.
+
+\subsection{Tipologie di Segnali}
+\label{subsec:tipologie}
+% Qui puoi includere il tuo file: \input{src/tipologie.tex}
+Contenuto della sottosezione sulle tipologie dei segnali (continui, discreti, deterministici, aleatori).
+
+\subsection{Rappresentazione e Grafici}
+\label{subsec:grafici}
+% Qui puoi includere il tuo file: \input{src/grafici segnali.tex}
+Descrizione dei grafici e dei segnali notevoli.
+
+\newpage
+
+\section{Analisi in Frequenza}
+\label{sec:analisi_frequenza}
+Introduzione all'analisi spettrale.
+
+\subsection{Serie di Fourier}
+\label{subsec:fourier_serie}
+Contenuto relativo alla Serie di Fourier per segnali periodici.
+
+\subsection{Trasformata di Fourier}
+\label{subsec:fourier_trasformata}
+Proprietà ed esempi della Trasformata di Fourier.
+
+\newpage
+
+\section{Sistemi LTI (Linear Time-Invariant)}
+\label{sec:sistemi_lti}
+Caratterizzazione dei sistemi lineari tempo-invarianti nel dominio del tempo e della frequenza.
+
+\subsection{Risposta all'Impulso e Convoluzione}
+\label{subsec:convoluzione}
+Calcolo dell'integrale di convoluzione e proprietà fondamentali.
+
+\end{document}

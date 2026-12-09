@@ -1,0 +1,6 @@
+\babel@toc {italian}{}\relax 
+\babel@toc {italian}{}\relax 
+\contentsline {section}{\numberline {1}Introduzione}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Tipologie di Segnali}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Grafici e Segnali Notevoli}{2}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Analisi di Fourier}{2}{section.2}%
