@@ -1,0 +1,98 @@
+MEGLIO FARE UNA INTRODUZIONE ALLE FUNZIONI A QUADRATO SOMMABILE
+\\
+\\
+Prese due funzioni $f_1(x), f_2(x)$ generalmente complesse (ovvero con coefficenti complessi)
+che appartengono al gruppo $\mathfrak{L}^2(E)$ (ovvero sono funzioni a \textit{quadrato sommabile}),
+vogliamo dimostrare che la loro somma sia ancora appartenente a $\mathfrak{L}^2(E)$. Dalla 
+definizione di \textit{funzione a quadrato sommabile} possiamo quindi dire che dobbiamo
+solo dimostrare:
+
+\[
+\int_{E}^{} \mathopen| f_1(x) + f_2(x) \mathclose|^2 < \infty
+\]
+
+Ovvero dimostrare che il termine $\mathopen| f_1(x) + f_2(x) \mathclose|^2$ sia un valore
+finito, di conseguenza siamo certi che il suo integrale sarà un numero finito. \\
+Cominciamo col sviluppare quest'ultima espressione seguendo la seguente proprietà dei nuemeri 
+complessi $ \mathopen| z \mathclose| ^2 = z \cdot z^*$, con $ z = \mathopen| f_1(x) + f_2(x) \mathclose| $
+
+\begin{align*}
+  \mathopen| f_1(x) + f_2(x) \mathclose|^2  &= (f_1(x) + f_2(x)) \cdot (f_1(x) + f_2(x))^* \\
+                                            &= (f_1(x) + f_2(x)) \cdot (f_1(x)^* + f_2(x)^*) \\
+                                            &= f_1(x)f_1(x)^* + f_1(x)f_2(x)^* + f_2(x)f_1(x)^* + f_2(x)f_2(x)^* \\ 
+\end{align*}
+
+Possiamo di nuovo sfruttare la proprietà $ \mathopen| z \mathclose| ^2 = z \cdot z^*$ per ripulire
+questa espressione.
+
+\begin{align*}
+  \mathopen| f_1(x) + f_2(x) \mathclose|^2  
+    &= f_1(x)f_1(x)^* + f_1(x)f_2(x)^* + f_2(x)f_1(x)^* + f_2(x)f_2(x)^* \\ 
+    &= \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 
+      + \underbrace{(f_1(x)f_2(x)^* + f_2(x)f_1(x)^*)}_{\text{termine misto}} \tag{1} \label{eq:termine_misto}
+\end{align*}
+
+Arrivati a questo punto se facessimo l'integrale di questa ultima espressione non sapremmo cosa 
+potrebbe uscirci: siamo certi che i termini $\mathopen| f_1(x) \mathclose|^2$ e 
+$\mathopen| f_2(x) \mathclose|^2$ siano due termini finiti quindi non avremmo problemi con l'integrale,
+ma il termine misto \eqref{eq:termine_misto} appena trovato potrebbe dare problemi in 
+quanto non sappiamo quanto vale. \\
+Studiamo allora una quantità che sappiamo con certezza essere finita: 
+$ \mathopen| f_1(x) - f_2(x) \mathclose|^2$, in quanto quadrato di due termini che sappiamo già
+esser finiti. \\
+Sviluppiamo allora l'espressione seguendo la proprietà già citata:
+
+\begin{align*}
+  \mathopen| f_1(x) - f_2(x) \mathclose|^2 \ge 0 \rightarrow
+    & (f_1(x) - f_2(x)) \cdot (f_1(x) - f_2(x))^* \ge 0 \\
+    & (f_1(x) - f_2(x)) \cdot (f_1(x)^* - f_2(x)^*) \ge 0 \\
+    & f_1(x)f_1(x)^* - f_1(x)f_2(x)^* - f_2(x)f_1(x)^* + f_2(x)f_2(x)^* \ge 0 \\
+    & \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 
+      - (f_1(x)f_2(x)^* + f_2(x)f_1(x)^*) \ge 0 \\
+    & (f_1(x)f_2(x)^* + f_2(x)f_1(x)^*) \le 
+      \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 \tag{2} \label{eq:sempre_minore}
+\end{align*}
+
+Da questo ultimo sviluppo abbiamo trovato un'informazione molto importante: il termine misto
+\eqref{eq:termine_misto} è \textbf{sempre} minore o uguale alla somma dei singoli moduli; dopo
+torneremo su questo. \\
+Continuiamo sfruttando una proprietà delle disequazioni: aggiungendo a entrambi i membri lo stesso
+valore la disequazione non cambia. In questo caso il valore sarà 
+$ \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 $, scelto per il solo scopo
+di fare apparire i valori simili alla prima equazione \eqref{eq:termine_misto}.
+
+\begin{align*}
+  \overbrace{\mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2}^{\text{appena aggiunto}}
+    + (f_1(x)f_2(x)^* + f_2(x)f_1(x)^*) 
+    &\le \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 
+    + \overbrace{\mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2}^{\text{appena aggiunto}} \\
+  \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 
+    + (f_1(x)f_2(x)^* + f_2(x)f_1(x)^*) &\le 
+    2(\mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2)
+\end{align*}
+
+Adesso il primo membro di questa disequazione è identico alla prima equazione
+che abbiamo sviluppato nel passaggio \eqref{eq:termine_misto}, sostituiamo allora il primo
+membro con l'equazione trovata prima:
+
+\begin{align*}
+  \mathopen| f_1(x) + f_2(x) \mathclose|^2 \le 
+  2(\mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2)
+\end{align*}
+
+Poichè non abbiamo fatto altro che sostituire, la disequazione è sempre la stessa del
+passaggio \eqref{eq:sempre_minore}, quindi la disuguaglianza, così come prima, è valida
+per ogni $x$; questo ci permette di poter svolgere l'integrale di entrambi i membri.
+
+\begin{align*}
+  \int_{E}^{} \big( \mathopen| f_1(x) + f_2(x) \mathclose|^2 \big)
+  \le 
+  2 \int_{E}^{}\big( \mathopen| f_1(x) \mathclose|^2 + \mathopen| f_2(x) \mathclose|^2 \big)
+\end{align*}
+
+Il secondo integrale si può facilmente scomporre nella somma dei singoli moduli che ovviamente farà
+un numero finito in quanto abbiamo ipotizzato che $f_1(x)$ e $f_2(x)$ sono a 
+\textbf{quadrato sommabile}. Ma se il secondo integrale è un valore finito allora per 
+via del $\le$ anche il primo lo sarà, dimostrando quindi che la 
+\textbf{somma di due funzioni a quadrato sommabile} è \underline{ancora} 
+una funzione a quadrato sommabile.

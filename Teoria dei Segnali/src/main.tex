@@ -5,6 +5,8 @@
 \usepackage[utf8]{inputenc}
 \usepackage[italian]{babel}
 \usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{amsfonts}
+\usepackage{amsmath}
 \usepackage{xcolor}
 \usepackage{float}
 \usepackage{tikz}
@@ -27,8 +29,13 @@
     linktoc=all % Rende cliccabile sia il testo che la pagina nell'indice
 }
 
+% --- CONFIGURAZIONE CITAZIONI
+\makeatletter
+\def\tagform@#1{\maketag@@@{\scriptsize(\ignorespaces#1\unskip\@@italiccorr)}}
+\makeatother
+
 \title{\textbf{\Huge Teoria dei Segnali}\\[0.5em] \Large Appunti e Moduli del Corso}
-\author{Autore}
+\author{Riccardo Di Michele}
 \date{\today}
 
 \begin{document}
