@@ -40,3 +40,6 @@ Thumbs.db
 # genereated files from Latex # 
 ######################
 **/out/*
+
+# vs code settings for every folder #
+**/.vscode/*
